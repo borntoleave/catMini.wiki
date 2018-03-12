@@ -1,5 +1,5 @@
 # Table of Contents
-* [Home](https://github.com/PetoiCamp/OpenCat/wiki)
+* [Home](https://github.com/borntoleave/catMini/wiki)
 * Introduction
 * Framework of hardware
 * Control hierarchy and communication
@@ -8,5 +8,5 @@
 * Sensor Fusion and perception
 * Programming movement
 * Behaviors(TBD)
-* [References](https://github.com/PetoiCamp/OpenCat/wiki/References)
+* [References](https://github.com/borntoleave/catMini/wiki/References)
 * Appendix
