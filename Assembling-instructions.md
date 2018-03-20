@@ -1,4 +1,4 @@
-![img](https://github.com/borntoleave/catMini/blob/master/Assembling/blockDiagram.jpg)
+![img](https://github.com/borntoleave/catMini/blob/master/Assembling/blockDiagram.png)
 ![img](https://github.com/borntoleave/catMini/blob/master/Assembling/1.jpg)
 ![img](https://github.com/borntoleave/catMini/blob/master/Assembling/2.jpg)
 ![img](https://github.com/borntoleave/catMini/blob/master/Assembling/3.jpg)
