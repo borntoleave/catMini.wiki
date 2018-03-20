@@ -1,3 +1,4 @@
+Understand the pinouts of each component in the kit. Understand how they are connected in the block diagram and in reality.
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/blockDiagram.png)
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/1.jpg)
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/2.jpg)
