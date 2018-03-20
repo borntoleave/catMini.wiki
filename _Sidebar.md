@@ -1,6 +1,6 @@
 # Table of Contents
-* [Assembling instructions](https://github.com/borntoleave/catMini/wiki/Assembling-instructions)
 * [Home](https://github.com/borntoleave/catMini/wiki)
+* [Assembling instructions](https://github.com/borntoleave/catMini/wiki/Assembling-instructions)
 * Introduction
 * Framework of hardware
 * Control hierarchy and communication
