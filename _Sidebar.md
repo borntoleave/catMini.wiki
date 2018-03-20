@@ -1,4 +1,5 @@
 # Table of Contents
+* [Assembling instructions](https://github.com/borntoleave/catMini/wiki/Assembling-instructions)
 * [Home](https://github.com/borntoleave/catMini/wiki)
 * Introduction
 * Framework of hardware
