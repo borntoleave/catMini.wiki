@@ -10,7 +10,7 @@ The back side of the soldered board.
 The front side of the soldered board.
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/3.jpg)
 
-2. Solder the MPU6050 board to the PCA9685 board. They are connected by the I2C interface. Link their Vcc, GND, SCL, SDA pins with ribbon cables. Later, the INT pin on MPU6050 will be linked to pin 2 of the Arduino Pro mini. Follow the board's direction and the wiring order shown in the picture. 
+2. Solder the MPU6050 board to the PCA9685 board. They are connected through I<sup>2</sup>C interface. Link their Vcc, GND, SCL, SDA pins with ribbon cables. Later, the INT pin on MPU6050 will be linked to pin 2 of the Arduino Pro mini. Follow the board's direction and the wiring order shown in the picture. 
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/4.jpg)
 
 3. Solder the infrared receiver to Arduino Pro mini. Recognize its pin names in the following picture. 
@@ -21,6 +21,8 @@ The signal pin should be soldered to pin 5 of Arduino. Vcc and GND should be sol
 
 Solder the buzzer and the INT wire of MPU6050 before or after soldering on the IR receiver. Again, pay attention to the positive and negative sign on the buzzer. Its positive should go into pin 4 on Arduino. 
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/6.jpg)
+
+4. Solder the Arduino Pro mini to PCA9685 board. They are connected through I<sup>2</sup>C interface. Link their Vcc, GND, SCL, SDA pins with ribbon cables. Notice that the VCC and GND have been occupied by the IR receiver, so you may solder the wires on its exposed pin legs. 
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/7.jpg)
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/8.jpg)
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/9.jpg)
