@@ -1,4 +1,4 @@
-Understand the pinouts of each component in the kit. Understand how they are connected in the block diagram and in reality.
+Understand the pinouts of each component in the kit. Understand how they are connected in the block diagram and in reality. Later you may change the configuration, however the corresponding pin numbers in code should also be updated. 
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/blockDiagram.png)
 
 1. Solder the PCA9685 servo board. Note that only the capacitor and the middle two 3 x 4 pin blocks are used. Pay attention to the sign of the lead on the board and the capacitor. If you're not sure, search the wiki for polarized capacitors. 
@@ -19,7 +19,7 @@ The front side of the soldered board.
 The signal pin should be soldered to pin 5 of Arduino. Vcc and GND should be soldered to the same side with Vcc pin. After soldering, bend the IR receiver so that its face is exposed outward. 
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/5.jpg)
 
-
+Solder the buzzer and the INT wire of MPU6050 before or after soldering on the IR receiver. Again, pay attention to the positive and negative sign on the buzzer. Its positive should go into pin 4 on Arduino. 
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/6.jpg)
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/7.jpg)
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/8.jpg)
