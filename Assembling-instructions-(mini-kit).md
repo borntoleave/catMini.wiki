@@ -27,9 +27,15 @@ Solder the buzzer and the INT wire of MPU6050 before or after soldering on the I
 Connect the V+ pin on PCA9685 to the Raw pin on Arduino and solder. There're two V+ pins on the PCA9685. Use the side shown in the following image. 
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/7.jpg)
 
-5. Solder on the power supply. 
+5. Solder on the power supply. The positive wire from battery pack will go through a slide switch, then connect to the other V+ on the PCA9685. 
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/8.jpg)
+
+Now the circuit part of CatMini is done! Double check with the block diagram to make sure every connection is correct. 
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/9.jpg)
+
+6. Install the circuit on to the frame. There are several types of screws used in the kit. Compare and recognize their actual sizes.  
+![img](https://github.com/borntoleave/catMini/blob/master/Images/IMG_3617.jpg)
+
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/10.jpg)
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/11.jpg)
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/12.jpg)
@@ -51,3 +57,6 @@ Connect the V+ pin on PCA9685 to the Raw pin on Arduino and solder. There're two
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/IMG_3613.jpg)
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/IMG_3614.jpg)
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/IMG_3615.jpg)
+
+After finishing the whole installation process, you may glue the slide switch to the battery holder. 
+![img](https://github.com/borntoleave/catMini/blob/master/Images/IMG_3616.jpg)
