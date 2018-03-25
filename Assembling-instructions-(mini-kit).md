@@ -1,5 +1,6 @@
 Understand the pinouts of each component in the kit. Understand how they are connected in the block diagram and in reality.
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/blockDiagram.png)
+First, solder the PCA9685 servo board. Note that only the capacitor and the middle two 3 x 4 pin blocks are used. Pay attention to the sign of the lead on the board and the capacitor. 
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/1.jpg)
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/2.jpg)
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/3.jpg)
