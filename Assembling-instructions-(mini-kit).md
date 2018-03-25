@@ -16,7 +16,7 @@ The front side of the soldered board.
 3. Solder the infrared receiver to Arduino Pro mini. Recognize its pin names in the following picture. 
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/irPin.png)
 
-The signal pin should be soldered to pin 5. Vcc and GND should be soldered to the same side of Arduino with Vcc pin. 
+The signal pin should be soldered to pin 5 of Arduino. Vcc and GND should be soldered to the same side with Vcc pin. After soldering, bend the IR receiver so that its face is exposed outward. 
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/5.jpg)
 
 
