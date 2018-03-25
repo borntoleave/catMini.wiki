@@ -1,12 +1,25 @@
 Understand the pinouts of each component in the kit. Understand how they are connected in the block diagram and in reality.
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/blockDiagram.png)
-First, solder the PCA9685 servo board. Note that only the capacitor and the middle two 3 x 4 pin blocks are used. Pay attention to the sign of the lead on the board and the capacitor. 
+
+1. Solder the PCA9685 servo board. Note that only the capacitor and the middle two 3 x 4 pin blocks are used. Pay attention to the sign of the lead on the board and the capacitor. If you're not sure, search the wiki for polarized capacitors. 
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/1.jpg)
+
+The back side of the soldered board.
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/2.jpg)
+
+The front side of the soldered board.
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/3.jpg)
+
+2. Solder the MPU6050 board to the PCA9685 board. They are connected by the I2C interface. Link their Vcc, GND, SCL, SDA pins with ribbon cables. Later, the INT pin on MPU6050 will be linked to pin 2 of the Arduino Pro mini. Follow the board's direction and the wiring order shown in the picture. 
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/4.jpg)
+
+3. Solder the infrared receiver to Arduino Pro mini. Recognize its pin names in the following picture. 
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/irPin.png)
+
+The signal pin should be soldered to pin 5. Vcc and GND should be soldered to the same side of Arduino with Vcc pin. 
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/5.jpg)
+
+
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/6.jpg)
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/7.jpg)
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/8.jpg)
