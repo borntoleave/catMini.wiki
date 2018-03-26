@@ -95,7 +95,7 @@ Install the covering wooden sticks so that the coils are fixed in place.
 Side view.
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/IMG_3612.jpg)
 
-14. Attach the control module to the wooden frame. Plug in the shoulder servos to PCA9865. Be CAREFUL with the directions and locations of plugs.
+14. Attach the control module to the wooden frame. Plug in the shoulder servos to PCA9865. Be CAREFUL with the directions and locations of plugs. The color code for servo wires is: brown (GND), red (V+), yellow (signal).
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/IMG_3613.jpg)
 
 15. Attach the thighs to the shoulder. Wrap the knee servo coils in the following pattern.
