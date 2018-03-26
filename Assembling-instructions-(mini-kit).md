@@ -50,19 +50,19 @@ Side view of the control module.
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/13.jpg)
 
 # Body Frame
-8. Most of the body frame will be fixed with screw Sa. Assemble the wooden pieces and the servo holders in the following manner. 
+8. Most of the body frame will be fixed by screw Sa. Assemble the wooden pieces and the servo holders in the following manner. 
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/14.jpg)
 
 Side view. Notice that not all screws are fulling screwed in. 
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/15.jpg)
 
-9. Install knee servos. Let the servos wires go through the hole of the servo holder. 
+9. Install knee servos. Let the servo's wire go through the hole on the servo holder. 
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/IMG_3600.jpg)
 
 Fix the servos with screws. 
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/IMG_3599.jpg)
 
-Direction matters. Install the four knee servos in the following order. 
+Direction matters. Install the four knee servos in the following pattern. 
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/IMG_3601.jpg)
 
 10. Install the shoulder servos. 
@@ -83,13 +83,13 @@ Side view.
 Bottom view.
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/IMG_3608.jpg)
 
-13. Take off the thighs. Wrap the shoulder servo wires like the following coil pattern.
+13. Take off the thighs. Wrap the shoulder servo coils in the following pattern.
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/IMG_3609.jpg)
 
 Top view.
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/IMG_3610.jpg)
 
-Install the covering wooden sticks so that the coils are fixed. 
+Install the covering wooden sticks so that the coils are fixed in place. 
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/IMG_3611.jpg)
 
 Side view.
@@ -98,9 +98,11 @@ Side view.
 14. Attach the control module to the wooden frame. Plug in the shoulder servos to PCA9865. Be CAREFUL with the directions and locations of plugs.
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/IMG_3613.jpg)
 
-
+15. Attach the thighs to the shoulder. Wrap the knee servo coils in the following pattern.
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/IMG_3614.jpg)
+
+Top view. The last one or two coils is used to fix the wire to the frame. Plug in the knee servos to PCA9865. Be CAREFUL with the directions and locations of plugs.
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/IMG_3615.jpg)
 
-After finishing the whole installation process, you may glue the slide switch to the battery holder. 
+16. After finishing the whole installation process, you may glue the slide switch to the battery holder. 
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/IMG_3616.jpg)
