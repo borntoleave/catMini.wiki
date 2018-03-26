@@ -1,6 +1,7 @@
 Understand the pinouts of each component in the kit. Understand how they are connected in the block diagram and in reality. Later you may change the configuration, however the corresponding pin numbers in code should also be updated. 
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/blockDiagram.png)
 
+# Circuit
 1. Solder the PCA9685 servo board. Note that only the capacitor and the middle two 3 x 4 pin blocks are used. Pay attention to the sign of the lead on the board and the capacitor. If you're not sure, search the wiki for polarized capacitors. 
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/1.jpg)
 
@@ -42,8 +43,13 @@ Arrange the circuit boards on the frame with the following orientation. Use self
 Cut excessive pin legs and lay the Arduino flat on the frame. Push the board into the slot and fix it with screws on the side. Screw in the MPU6050 next to it.
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/11.jpg)
 
+7. Install the battery holder to the frame.
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/12.jpg)
+
+Side view of the control module. 
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/13.jpg)
+
+# Body Frame
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/14.jpg)
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/15.jpg)
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/IMG_3599.jpg)
