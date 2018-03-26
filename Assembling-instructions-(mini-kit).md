@@ -36,8 +36,12 @@ Now the circuit part of CatMini is done! Double check with the block diagram to 
 6. Install the circuit on to the frame. There are several types of screws used in the kit. Compare and recognize their actual sizes.  
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/IMG_3617.jpg)
 
+Arrange the circuit boards on the frame with the following orientation. Use self-tapping screws to fix them to the frame.
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/10.jpg)
+
+Cut excessive pin legs and lay the Arduino flat on the frame. Push the board into the slot and fix it with screws on the side. Screw in the MPU6050 next to it.
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/11.jpg)
+
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/12.jpg)
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/13.jpg)
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/14.jpg)
