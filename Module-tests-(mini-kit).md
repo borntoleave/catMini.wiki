@@ -72,7 +72,18 @@ Think about the direction system clearly.
 
 After fine-tuned all limbs' angles, enter 's' in case that you forgot to save one calibration.
 
-11. You can enter 'g[gait]' or 'p[posture]' in serial monitor to trigger various behaviors. 'd' is always good if you want to calm the robot down. You can also control it with the IR remote. 
+11. You can enter 'g[gait]' or 'p[posture]' in serial monitor to trigger various behaviors. 'd' is always good if you want to calm the robot down. 
+* bd: bound
+* tr: trot
+* wk: walk
+* cr: crawl
+* bk: back
+* suffix L/R means turning left/right with current gait.
+* from bound to back, it (roughly) follows a trend of reducing speed.
+
+A more detailed abbreviation table can be found in the sketch.
+
+12. You can also control the robot with IR remote. 
 
 **Note**: The fluorescent light may interfere the IR signal. You can point the remote closer to the IR sensor for better controlling.
 
