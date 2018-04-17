@@ -75,9 +75,11 @@ After fine-tuned all limbs' angles, enter 's' in case that you forgot to save on
 11. You can enter 'g[gait]' or 'p[posture]' in serial monitor to trigger various behaviors. 'd' is always good if you want to calm the robot down. You can also control it with the IR remote. 
 
 **Note**: The fluorescent light may interfere the IR signal. You can point the remote closer to the IR sensor for better controlling.
+
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/remote1.jpg)
 
 Consider to re-design the key map as one creative project.
+
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/remote2.jpg)
  
 
