@@ -91,7 +91,7 @@ A more detailed abbreviation table can be found in the sketch.
 
 Consider to re-design the key map as one creative project.
 
-![img](https://github.com/borntoleave/catMini/blob/master/Images/remote2.jpg)
+![img](https://github.com/borntoleave/catMini/blob/master/Images/remote2.jpg){:height="50%" width="50%"}
  
 
  
