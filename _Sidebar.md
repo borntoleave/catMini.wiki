@@ -4,7 +4,7 @@
 * [Module tests (mini kit)](https://github.com/borntoleave/catMini/wiki/Module-tests-(mini-kit))
 * Introduction
 * Framework of hardware
-* Control hierarchy and communication
+* [Control hierarchy and communication](https://github.com/borntoleave/catMini/wiki/Control-hierarchy-and-communication)
 * Motion module, calibration and test
 * Sensors and test
 * Sensor fusion and perception
