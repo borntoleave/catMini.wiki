@@ -11,3 +11,10 @@ Note: If​ you have previously added other libraries and see error message "XXX
 ​4. Download a fresh ​CatMini repository from GitHub. Choose board as "Arduino pro or pro mini". ​C​ompile writeConst.ino and CatMini.ino. There should be no error message and shows usage percentage. ​(The libraries shouldn't appear in your CatMini folder)
 
 # 2. Calibrate MPU6050 and write other constants. 
+
+1. Install all the circuit components onto the frame, then connect Arduino to your laptop through USB.
+
+2. In Arduino IDE, select port with the keyword "usb".
+
+3. Open the sketch writeConst.ino. If it's your first time uploading this sketch unto the board, change the INIT to be true
+`#define INIT true`
