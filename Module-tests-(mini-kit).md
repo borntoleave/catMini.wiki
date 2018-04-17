@@ -17,4 +17,4 @@ Note: If​ you have previously added other libraries and see error message "XXX
 2. In Arduino IDE, select port with the keyword "usb".
 
 3. Open the sketch writeConst.ino. If it's your first time uploading this sketch unto the board, change the INIT to be true
-`#define INIT true`
+```c#define INIT true```
