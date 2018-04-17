@@ -2,6 +2,7 @@
 * [Home](https://github.com/borntoleave/catMini/wiki)
 * Introduction
 * Framework of hardware
+* Gait generation algorithms
 * [Control hierarchy and communication](https://github.com/borntoleave/catMini/wiki/Control-hierarchy-and-communication)
 * Motion module, calibration and test
 * Sensors and test
