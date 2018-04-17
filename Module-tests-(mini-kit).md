@@ -16,5 +16,39 @@ Note: If​ you have previously added other libraries and see error message "XXX
 
 2. In Arduino IDE, select port with the keyword "usb".
 
-3. Open the sketch writeConst.ino. If it's your first time uploading this sketch unto the board, change the INIT to be true
-```c#define INIT true```
+3. Open the sketch **writeConst.ino**. If it's your first time uploading this sketch onto the board, change the INIT to be true
+```c
+#define INIT true
+```
+
+4. After successfully uploading the sketch, open the **Serial Monitor** under **Tools**. Choose baud rate to be 57600, or the same number in
+```c  
+Serial.begin(57600);
+```
+You should see several messages indicating the calibration process. There are 6 parameters to be calibrated. Wait until all numbers appear, then the calibration will be saved to the board. 
+
+```
+......
+
+123456
+```
+
+5. Then open **catMini.ino**. Upload the sketch. 
+
+**Notice**: If it's your first time uploading this sketch to the board, the servos are not calibrated. They could rotate to any angle and cause damage. Take off the whole legs from shoulder servos to make sure every servo can rotate freely.
+
+6. After uploading, you should hear the opening music. The servos will rotate at once then stop at certain angle. Open the Serial Monitor and enter letter 'c', to start the calibration process.
+
+7. In serial monitor, it will show the list of calibration values for each servo. 
+
+`
+0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15
+0 0 0 0 0 0 0 0 0 0  0  0  0  0  0  0
+`
+
+The first row are the servo indexes shown in the image. The second row are the initial calibration values to be tuned. 8 ~ 11 are shoulder servos, 12 ~ 15 are knee servos, in clockwise order. Other indexes are reserved for more advanced models. 
+
+
+
+ 
+
