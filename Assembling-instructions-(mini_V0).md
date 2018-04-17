@@ -69,6 +69,7 @@ Direction matters. Install the four knee servos in the following pattern.
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/IMG_3602.jpg)
 
 11. Prepare the four thighs.
+
 Cut the cross servo arm according to the image below. Insert the longer side, then press the shorter side into the track of the thigh. Make sure it can slide freely in the track. You may drop some lubricant in the track before hand. Install the spring to keep the servo arm in the structure. Be careful that the spring may jump around and hard to find. 
 
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/arm.png)
