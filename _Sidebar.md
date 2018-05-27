@@ -13,5 +13,5 @@
 * Appendix
 ----
 Mini_v0
-* [Assembling instructions](https://github.com/borntoleave/catMini/wiki/Assembling-instructions-(mini_v0))
-* [Module tests](https://github.com/borntoleave/catMini/wiki/Module-tests-(mini_v0))
+* [Hardware setup](https://github.com/borntoleave/catMini/wiki/Assembling-instructions-(mini_v0))
+* [Software setup](https://github.com/borntoleave/catMini/wiki/Module-tests-(mini_v0))
