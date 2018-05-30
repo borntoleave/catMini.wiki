@@ -50,13 +50,16 @@ Side view of the control module.
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/13.jpg)
 
 # Body Frame
-8. Most of the body frame will be fixed by screw Sa. Assemble the wooden pieces and the servo holders in the following manner. 
+8. You could print all the body frames using the STL files. However, I recommend print one piece of each component, screw in the holes, and use it as a punch to duplicate wooden pieces.
+![img](https://github.com/borntoleave/catMini/blob/master/Images/frameDim.png)
+
+9. Most of the body frame will be fixed by screw Sa. Assemble the wooden pieces and the servo holders in the following manner. 
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/14.jpg)
 
 Side view. Notice that not all screws are fulling screwed in. 
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/15.jpg)
 
-9. Install knee servos. Let the servo's wire go through the hole on the servo holder. 
+10. Install knee servos. Let the servo's wire go through the hole on the servo holder. 
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/IMG_3600.jpg)
 
 Fix the servos with screws. 
@@ -65,10 +68,10 @@ Fix the servos with screws.
 Direction matters. Install the four knee servos in the following pattern. 
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/IMG_3601.jpg)
 
-10. Install the shoulder servos. 
+11. Install the shoulder servos. 
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/IMG_3602.jpg)
 
-11. Prepare the four thighs.
+12. Prepare the four thighs.
 
 Cut the cross servo arm according to the image below. Insert the longer side, then press the shorter side into the track of the thigh. Make sure it can slide freely in the track. You may drop some lubricant in the track before hand. Install the spring to keep the servo arm in the structure. Be careful that the spring may jump around and hard to find. 
 
@@ -77,7 +80,7 @@ Cut the cross servo arm according to the image below. Insert the longer side, th
 There are eight installations for four legs.
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/IMG_3603.jpg)
 
-12. Attach the knee servos to the thighs, but don't screw yet. 
+13. Attach the knee servos to the thighs, but don't screw yet. 
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/IMG_3604.jpg)
 
 Attach the thighs to the shoulder, but don't screw yet. It just gives you a feeling how the limbs are connected. 
@@ -89,7 +92,7 @@ Side view.
 Bottom view.
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/IMG_3608.jpg)
 
-13. Take off the thighs. Wrap the shoulder servo coils in the following pattern.
+14. Take off the thighs. Wrap the shoulder servo coils in the following pattern.
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/IMG_3609.jpg)
 
 Top view.
@@ -101,14 +104,14 @@ Install the covering wooden sticks so that the coils are fixed in place.
 Side view.
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/IMG_3612.jpg)
 
-14. Attach the control module to the wooden frame. Plug in the shoulder servos to PCA9865. Be CAREFUL with the directions and locations of plugs. The color code for servo wires is: brown (GND), red (V+), yellow (signal).
+15. Attach the control module to the wooden frame. Plug in the shoulder servos to PCA9865. Be CAREFUL with the directions and locations of plugs. The color code for servo wires is: brown (GND), red (V+), yellow (signal).
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/IMG_3613.jpg)
 
-15. Attach the thighs to the shoulder. Wrap the knee servo coils in the following pattern.
+16. Attach the thighs to the shoulder. Wrap the knee servo coils in the following pattern.
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/IMG_3614.jpg)
 
 Top view. The last one or two coils is used to fix the wire to the frame. Plug in the knee servos to PCA9865. Be CAREFUL with the directions and locations of plugs.
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/IMG_3615.jpg)
 
-16. After finishing the whole installation process, you may glue the slide switch to the battery holder. 
+17. After finishing the whole installation process, you may glue the slide switch to the battery holder. 
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/IMG_3616.jpg)
