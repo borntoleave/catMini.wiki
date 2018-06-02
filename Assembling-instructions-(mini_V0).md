@@ -116,5 +116,16 @@ Top view. The last one or two coils is used to fix the wire to the frame. Plug i
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/assembled.png)
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/IMG_3615.jpg)
 
+**Servo Motor #**|** PIN**
+:-----:|:-----:
+9|4
+8|5
+10|10
+11|11
+13|6
+12|7
+14|8
+15|9
+
 17. After finishing the whole installation process, you may glue the slide switch to the battery holder. 
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/IMG_3616.jpg)
