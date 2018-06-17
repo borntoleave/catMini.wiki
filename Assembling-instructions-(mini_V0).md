@@ -113,14 +113,15 @@ Side view.
 ![img](https://github.com/borntoleave/catMini/blob/master/Images/IMG_3614.jpg)
 
 Top view. The last one or two coils is used to fix the wire to the frame. Plug in the knee servos to PCA9865. Be CAREFUL with the directions and locations of plugs. 
-![img](https://github.com/borntoleave/catMini/blob/master/Images/assembled.png)
+![img](https://github.com/borntoleave/catMini/blob/master/Images/IMG_3615.jpg)
 
 There's a lookup table in the scratch code (writeConst.ino) for the mapping between servo indexes and pin numbers on PCA9685:
 ```c
 byte pins[] = {0, 0, 0, 0, 0, 0, 0, 0, 5, 4, 10, 11, 7, 6,8, 9};
 ```
+Servo indexes 0~7 are reserved for more advanced model. 
 
-**Servo Index #**|** PIN # on PCA9685**
+**Servo Index**| PIN # on PCA9685
 :-----:|:-----:
 8|5
 9|4
@@ -131,7 +132,7 @@ byte pins[] = {0, 0, 0, 0, 0, 0, 0, 0, 5, 4, 10, 11, 7, 6,8, 9};
 14|8
 15|9
 
-![img](https://github.com/borntoleave/catMini/blob/master/Images/IMG_3615.jpg)
+![img](https://github.com/borntoleave/catMini/blob/master/Images/assembled.png)
 Servo 14 is hidden in the above picture.
 
 17. After finishing the whole installation process, you may glue the slide switch to the battery holder. 
