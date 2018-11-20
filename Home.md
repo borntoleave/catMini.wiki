@@ -1,4 +1,4 @@
-This is the repository for OpenCat project.
+This is the old (obsolete) repository for OpenCat project.
 
 The goal is to collaborate talents for this cute quadruped robot. It's still a complex system only for skilled makers, yet we want to share it with the public by mass production and bringing down the cost.
 
